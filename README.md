@@ -53,7 +53,7 @@ The local profile is a convenience for separating progress in one browser. It is
 .
 ├── Start Typin.cmd
 ├── start.js
-└── dist/
+└── code/
     ├── index.html
     ├── styles.css
     ├── app.js
@@ -62,5 +62,3 @@ The local profile is a convenience for separating progress in one browser. It is
     ├── store.js
     └── typing.js
 ```
-
-`start.js` serves the static files from `dist/` using Node.js built-in modules. There is no separate backend or cloud sync service in this local-only version.
