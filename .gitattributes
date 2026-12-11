@@ -1,2 +1,3 @@
-code/*.html linguist-detectable=true
-code/*.css linguist-detectable=true
+code/* linguist-detectable=true
+start.js linguist-detectable=true
+Start Typin.cmd linguist-detectable=true
