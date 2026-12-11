@@ -50,7 +50,7 @@ const server = createServer((request, response) => {
     return;
   }
 
-  readFile(join(__dirname, "dist", file), (error, contents) => {
+  readFile(join(__dirname, "code", file), (error, contents) => {
     if (error) {
       response.writeHead(500);
       response.end("Typin could not read " + file + ".");
